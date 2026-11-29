@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="269" viewBox="0 0 840 269" role="img" aria-labelledby="t d">
+  <title id="t">Karaokê no Terminal</title>
+  <desc id="d">Toca uma música e mostra a letra sincronizada no terminal com cara de código: cada verso vira uma linha de Python, JS, PHP, Rust ou SQL, com destaque de sintaxe. Interface em Tkinter que busca a letra já sincronizada na API do LRCLIB; player com pausa e busca via ffplay, layout responsivo e fonte de altura dupla. Stack: Python, FFmpeg, Windows Terminal.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0.35" stop-color="#0D1117"/><stop offset="1" stop-color="#1A0F24"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF4FA3"/><stop offset="1" stop-color="#7C5CFF"/></linearGradient>
+    <linearGradient id="rule" x1="0" x2="1"><stop offset="0" stop-color="#FF4FA3"/><stop offset="0.5" stop-color="#7C5CFF"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/></linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0" r="0.7"><stop offset="0" stop-color="#FF4FA3" stop-opacity="0.16"/><stop offset="1" stop-color="#FF4FA3" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="840" height="269" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="840" height="269" fill="url(#bg)"/>
+    <rect width="840" height="269" fill="url(#glow)"/>
+    <rect x="0" y="0" width="840" height="2" fill="url(#rule)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="268" rx="14" fill="none" stroke="#3A2350"/>
+  <rect x="0" y="28" width="3" height="58" fill="url(#bar)"/>
+  <text x="32" y="45" fill="#FF79C6" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" letter-spacing="1.2">PÚBLICO · AUTORIA PRÓPRIA · PROJETO PESSOAL</text>
+  <text x="576" y="46" text-anchor="end" fill="#FF4FA3" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22">↗</text>
+  <line x1="604" y1="24" x2="604" y2="245" stroke="#3A2350"/>
+  <text x="628" y="44" fill="#FF79C6" fill-opacity="0.75" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" letter-spacing="1.2">STACK</text>
+  <text x="32" y="80" fill="#F0F6FC" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="26" font-weight="700">Karaokê no Terminal</text>
+  <text x="32" y="114" fill="#D0D7DE" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16">Toca uma música e mostra a letra sincronizada no terminal com</text>
+  <text x="32" y="137" fill="#D0D7DE" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16">cara de código: cada verso vira uma linha de Python, JS, PHP,</text>
+  <text x="32" y="160" fill="#D0D7DE" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16">Rust ou SQL, com destaque de sintaxe.</text>
+  <text x="32" y="195" fill="#FF4FA3" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14">→</text>
+  <text x="52" y="195" fill="#9BA3AE" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14">Interface em Tkinter que busca a letra já sincronizada na API do LRCLIB;</text>
+  <text x="52" y="215" fill="#9BA3AE" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14">player com pausa e busca via ffplay, layout responsivo e fonte de altura</text>
+  <text x="52" y="235" fill="#9BA3AE" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14">dupla.</text>
+  <svg x="628" y="62" width="40" height="40" viewBox="0 0 256 256" role="img" aria-label="Python"><rect width="256" height="256" fill="#242938" rx="60"/><path fill="url(#i50_paint0_linear_2_47)" d="M127.279 29C76.5066 29 79.6772 51.018 79.6772 51.018L79.7338 73.8284H128.185V80.6772H60.4893C60.4893 80.6772 28 76.9926 28 128.222C28 179.452 56.3573 177.636 56.3573 177.636H73.2812V153.863C73.2812 153.863 72.369 125.506 101.186 125.506H149.24C149.24 125.506 176.239 125.942 176.239 99.4123V55.5461C176.239 55.5461 180.338 29 127.279 29ZM100.563 44.339C105.384 44.339 109.28 48.2351 109.28 53.0556C109.28 57.8761 105.384 61.7723 100.563 61.7723C95.7426 61.7723 91.8465 57.8761 91.8465 53.0556C91.8465 48.2351 95.7426 44.339 100.563 44.339Z"/><path fill="url(#i50_paint1_linear_2_47)" d="M128.721 227.958C179.493 227.958 176.323 205.941 176.323 205.941L176.266 183.13H127.815V176.281H195.511C195.511 176.281 228 179.966 228 128.736C228 77.5062 199.643 79.323 199.643 79.323H182.719V103.096C182.719 103.096 183.631 131.453 154.814 131.453H106.76C106.76 131.453 79.7607 131.016 79.7607 157.546V201.412C79.7607 201.412 75.6615 227.958 128.721 227.958ZM155.437 212.619C150.616 212.619 146.72 208.723 146.72 203.903C146.72 199.082 150.616 195.186 155.437 195.186C160.257 195.186 164.154 199.082 164.154 203.903C164.154 208.723 160.257 212.619 155.437 212.619Z"/><defs><linearGradient id="i50_paint0_linear_2_47" x1="47.22" x2="146.333" y1="46.896" y2="145.02" gradientUnits="userSpaceOnUse"><stop stop-color="#387EB8"/><stop offset="1" stop-color="#366994"/></linearGradient><linearGradient id="i50_paint1_linear_2_47" x1="108.056" x2="214.492" y1="109.905" y2="210.522" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE052"/><stop offset="1" stop-color="#FFC331"/></linearGradient></defs></svg>
+  <svg x="678" y="62" width="40" height="40" viewBox="0 0 256 256" role="img" aria-label="FFmpeg"><rect width="256" height="256" fill="#242938" rx="60"/><g transform="translate(56 56) scale(6)"><path fill="#0DA613" d="M21.72 17.91V6.5l-.53-.49L9.05 18.52l-1.29-.06L24 1.53l-.33-.95-11.93 1-5.75 6.6v-.23l4.7-5.39-1.38-.77-9.11.77v2.85l1.91.46v.01l.19-.01-.56.66v10.6c.609-.126 1.22-.241 1.83-.36L14.12 5.22l.83-.04L0 21.44l9.67.82 1.35-.77 6.82-6.74v2.15l-5.72 5.57 11.26.95.35-.94v-3.16l-3.29-.18c.434-.403.858-.816 1.28-1.23z"/></g></svg>
+  <svg x="728" y="62" width="40" height="40" viewBox="0 0 256 256" role="img" aria-label="Windows Terminal">
+<g clip-path="url(#i52_clip0_33_480)">
+<path d="M196 0H60C26.8629 0 0 26.8629 0 60V196C0 229.137 26.8629 256 60 256H196C229.137 256 256 229.137 256 196V60C256 26.8629 229.137 0 196 0Z" fill="#242938"/>
+<path d="M40 65.6631L110.968 55.9983L111 124.453L40.0656 124.857L40 65.6631ZM110.935 132.34L110.99 200.855L40.0557 191.102L40.0517 131.881L110.935 132.34ZM119.537 54.7335L213.636 41V123.582L119.537 124.33V54.7335ZM213.658 132.984L213.636 215.195L119.537 201.914L119.406 132.831L213.658 132.984Z" fill="#00ADEF"/>
+</g>
+<defs>
+<clipPath id="i52_clip0_33_480">
+<rect width="256" height="256" fill="white"/>
+</clipPath>
+</defs>
+</svg>
+</svg>
